@@ -1,0 +1,13 @@
+{
+  "app_name": "my-app",
+  "version": "2.0.0",
+  "debug": false,
+  "database": {
+    "host": "db.production.internal",
+    "port": 5432,
+    "name": "app_production",
+    "ssl": true
+  },
+  "log_level": "INFO",
+  "cache_enabled": true
+}

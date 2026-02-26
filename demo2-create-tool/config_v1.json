@@ -1,0 +1,12 @@
+{
+  "app_name": "my-app",
+  "version": "1.0.0",
+  "debug": true,
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "app_dev"
+  },
+  "log_level": "DEBUG",
+  "legacy_mode": true
+}
